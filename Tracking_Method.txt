@@ -1,0 +1,8 @@
+TRACKING SPEED - defined operationally as LOAD-POWER SETTLING TIME, not time to true MPP.
+For each step t0=10,14,18,21 s, analyze through next wind change/end.
+Reference is median load power over final 0.5 s, excluding final 0.05 s.
+A settled response remains within +/-5% (minimum +/-1 W) of that reference through segment end.
+If reference has >5% peak-to-peak variation, mark UNSTEADY_REFERENCE.
+If not settled, mark NOT_SETTLED (NaN); do not assign a fabricated time.
+This checks observed power stabilization only, not maximum-power convergence.
+Transient plots may need additional testing if responses remain unsettled.

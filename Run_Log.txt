@@ -1,0 +1,34 @@
+GROUP 18 | FINAL AI WIND MPPT | REPRODUCIBLE DYNAMIC VALIDATION
+Averaged-switch Simscape; hypothetical 0.075 Wb machine; not hardware validation.
+Both adaptive controllers use Stage 16 startup duty 0.68 through 10 s.
+Fixed072 starts at 0.72; energy comparisons start at t=10 s.
+Loaded 3 Stage 16 physical controller models; Rload=40.000 ohm.
+Training current CSV: 36 finite samples, max 11.995 A.
+Training audit: Saved scan peak-current values <12 A
+
+PROFILE 1: wind_steps (24 seconds)
+  Running Fixed072...
+    E10-24= 3956.96 J, E12-24= 3428.21 J, Pfinal4= 307.42 W, Ipeak(10+)=10.15 A, duty 0.720..0.720 [PASS]
+  Running PO      ...
+    E10-24= 3829.98 J, E12-24= 3300.02 J, Pfinal4= 303.12 W, Ipeak(10+)= 9.63 A, duty 0.635..0.695 [PASS]
+  Running ANN     ...
+    E10-24= 3993.58 J, E12-24= 3445.57 J, Pfinal4= 306.98 W, Ipeak(10+)=10.27 A, duty 0.680..0.723 [PASS]
+
+PROFILE 2: wind_gusts (24 seconds)
+  Running Fixed072...
+    E10-24= 3798.54 J, E12-24= 3238.44 J, Pfinal4= 274.21 W, Ipeak(10+)= 9.80 A, duty 0.720..0.720 [PASS]
+  Running PO      ...
+    E10-24= 3674.38 J, E12-24= 3129.59 J, Pfinal4= 261.36 W, Ipeak(10+)= 9.23 A, duty 0.640..0.685 [PASS]
+  Running ANN     ...
+    E10-24= 3835.17 J, E12-24= 3256.48 J, Pfinal4= 274.07 W, Ipeak(10+)=10.43 A, duty 0.680..0.723 [PASS]
+
+COMPARISON SUMMARY (energy integrated only over 10..24 s):
+wind_steps: ANN 3993.58J; PO 3829.98J; Fixed072 3956.96J; vs PO +4.27%; vs Fixed072 +0.93%
+wind_gusts: ANN 3835.17J; PO 3674.38J; Fixed072 3798.54J; vs PO +4.38%; vs Fixed072 +0.96%
+TRAINING CURRENT AUDIT: Saved scan peak-current values <12 A
+CONCLUSIONS: The comparison uses only simulation data. Do not claim hardware efficiency,
+a global MPP, switching-transient validation, or an AI advantage when data do not show one.
+Mechanical energy and delta rotor kinetic energy do NOT close the full electrical loss balance.
+No retraining performed; original Stage 16 controller models and weights were not saved or altered.
+
+STANDALONE PROJECT RUN PASSED. Results: C:\Users\waris\OneDrive\Documents\Project AiFPE\Group18_AI_MPPT_Submission\Results

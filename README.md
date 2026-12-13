@@ -36,7 +36,7 @@ The original simulation workspace structure is retained so relative paths in the
 
 Required software: MATLAB R2026b, Simulink, Simscape, Simscape Electrical and Deep Learning Toolbox.
 
-Once the missing source files have been uploaded, set the MATLAB Current Folder to `MATLAB simulation files` and run:
+Set the MATLAB Current Folder to `MATLAB simulation files` and run:
 
 ```matlab
 bdclose('all')
@@ -47,6 +47,6 @@ Use `run_validation` for aerodynamic model checks and settling-time analysis and
 
 See [original detailed instructions](MATLAB%20simulation%20files/README_START_HERE.txt) for methodology, prerequisites, and limitations.
 
-## Upload status
+## Repository completeness
 
-The report, presentation, figures, CSV datasets and available results are organized. The original MATLAB scripts, five SLX models, saved ANN MAT file and Cp validation text must still be uploaded into their original paths before the project can be reproduced. The original manifest predates the final supplemental validation.
+All 31 project files are present, including five MATLAB scripts, five Simulink models, the trained ANN, training datasets, simulation results, validation evidence, report and presentation. The original file manifest predates the final supplemental validation. Repository paths and file hashes have been checked against the prepared project archive; the simulations have not been independently rerun during repository verification.

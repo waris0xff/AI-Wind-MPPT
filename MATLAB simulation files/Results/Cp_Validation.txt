@@ -1,0 +1,7 @@
+Group 18 | Cp aerodynamic model check
+Source: EXACT law from Simulink Wind Aerodynamic Model MATLAB Function block.
+rho=1.225 kg/m^3, R=1.100 m, CpMax=0.43, lambdaOpt=7.
+Peak Cp 0.43000 at lambda 7.00; below Betz limit 16/27=0.59259.
+Maximum relative torque-power consistency residual 4.16e-16.
+PASS: internal analytic/numerical consistency checks.
+LIMITATION: not independently validated against an empirical turbine curve or manufacturer data.

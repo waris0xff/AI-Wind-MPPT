@@ -23,14 +23,14 @@ All six reported simulations passed the implemented screening checks. ANN does n
 
 ## Repository organization
 
-- [Documentation](Documentation): final report and presentation.
+- [Documentation](Documentation): final technical report.
 - [MATLAB simulation files](MATLAB%20simulation%20files): original simulation workspace, instructions and original file manifest.
   - Data: training scans, labels and saved ANN.
   - Figures: architecture and training evidence.
   - Models: Simulink models and optional training script.
   - Results: simulation metrics, plots and validation evidence.
 
-The original simulation workspace structure is retained so relative paths in the MATLAB scripts remain valid. The presentation video and generated Simulink caches are intentionally excluded.
+The original simulation workspace structure is retained so relative paths in the MATLAB scripts remain valid. Generated Simulink caches are intentionally excluded.
 
 ## Reproduction
 
@@ -49,4 +49,4 @@ See [original detailed instructions](MATLAB%20simulation%20files/README_START_HE
 
 ## Repository completeness
 
-All 31 project files are present, including five MATLAB scripts, five Simulink models, the trained ANN, training datasets, simulation results, validation evidence, report and presentation. The original file manifest predates the final supplemental validation. Repository paths and file hashes have been checked against the prepared project archive; the simulations have not been independently rerun during repository verification.
+All 30 project files are present, including five MATLAB scripts, five Simulink models, the trained ANN, training datasets, simulation results, validation evidence and the technical report. The original file manifest predates the final supplemental validation. Repository paths and file hashes have been checked against the prepared project archive; the simulations have not been independently rerun during repository verification.
